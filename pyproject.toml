@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motion-input-ai"
+version = "0.1.0"
+description = "Camera-based movement recognition with causal temporal models"
+requires-python = ">=3.11,<3.13"
+dependencies = ["numpy>=1.26,<3", "torch>=2.5,<3"]
+
+[project.optional-dependencies]
+pose = ["mediapipe>=0.10.20,<0.11", "opencv-contrib-python>=4.10,<5"]
+
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools]
+packages = ["motion", "iterations", "synthetic"]

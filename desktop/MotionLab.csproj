@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <Assets Condition="'$(Assets)' == ''">$(MSBuildProjectDirectory)/../local</Assets>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3179.45"/>
+    <EmbeddedResource Include="ui/*.mjs;ui/*.html;ui/*.css" LogicalName="ui/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(Assets)/model.json" LogicalName="ui/model.json" />
+    <EmbeddedResource Include="$(Assets)/pose_landmarker_lite.task" LogicalName="ui/motion/pose_landmarker_lite.task" />
+    <EmbeddedResource Include="$(Assets)/vision_bundle.mjs" LogicalName="ui/motion/vision/vision_bundle.mjs" />
+    <EmbeddedResource Include="$(Assets)/vision_wasm_internal.js" LogicalName="ui/motion/vision/wasm/vision_wasm_internal.js" />
+    <EmbeddedResource Include="$(Assets)/vision_wasm_internal.wasm" LogicalName="ui/motion/vision/wasm/vision_wasm_internal.wasm" />
+    <EmbeddedResource Include="$(Assets)/vision_wasm_nosimd_internal.js" LogicalName="ui/motion/vision/wasm/vision_wasm_nosimd_internal.js" />
+    <EmbeddedResource Include="$(Assets)/vision_wasm_nosimd_internal.wasm" LogicalName="ui/motion/vision/wasm/vision_wasm_nosimd_internal.wasm" />
+  </ItemGroup>
+  <Target Name="ExcludeWpf" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Reference.Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+</Project>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="bs">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; connect-src 'none'; media-src blob:; style-src 'unsafe-inline'"
+  />
+  <title>Vođeno snimanje</title>
+  <style>
+    body {
+      max-width: 44rem;
+      margin: auto;
+      padding: 1rem;
+      font: 1.15rem system-ui;
+      color: #eaf4ff;
+      background: #102237;
+    }
+    video {
+      display: block;
+      width: 100%;
+      max-height: 48vh;
+      transform: scaleX(-1);
+      margin: 1rem auto;
+    }
+    button,
+    select,
+    a {
+      font: inherit;
+      padding: 0.6rem;
+      margin: 0.3rem;
+      border-radius: 0.5rem;
+      color: #102237;
+      background: #8ee7d1;
+    }
+    button:disabled {
+      opacity: 0.5;
+    }
+    output {
+      display: block;
+      font-size: 1.6rem;
+      min-height: 4rem;
+    }
+  </style>
+  <h1>Vođeno snimanje</h1>
+  <p>
+    Stanite tako da se vidi cijelo tijelo. Kamera snima bez zvuka. Snimak i vremena uputa možete
+    sačuvati na ovom uređaju.
+  </p>
+  <label><input type="checkbox" id="consent" /> Pristajem na snimanje.</label>
+  <select id="size" aria-label="Trajanje">
+    <option value="short">4 min</option>
+    <option value="medium">7 min</option>
+    <option value="long">10 min</option>
+  </select>
+  <video muted autoplay playsinline></video>
+  <output>Provjerite kadar prije početka.</output>
+  <button id="preview">Kamera</button
+  ><button id="start" disabled>Snimi</button
+  ><button id="stop" disabled>Zaustavi</button>
+  <p id="files"></p>
+  <script src="protocol.js"></script>
+  <script src="record.js"></script>
+</html>

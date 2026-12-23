@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Analiza pokreta</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="lab.css" />
+  </head>
+  <body>
+    <dialog id="guide" aria-labelledby="guideTitle">
+      <h2 id="guideTitle">Kako pravilno izvršiti kalibraciju</h2>
+      <p>
+        Tokom kalibracije model procjenjuje veličinu tijela na slici i bilježi položaj kukova i
+        skočnih zglobova dok mirujete. S tim položajem kasnije poredi vaše pokrete. Ako tokom
+        kalibracije savijete koljena, model može previdjeti čučanj ili prepoznati uspravljanje kao
+        skok.
+      </p>
+      <ol>
+        <li>
+          Odaberite <b>Uključi kameru</b>. Okrenite se prema kameri i odmaknite se dok vam se na
+          slici ne vide glava i oba stopala.
+        </li>
+        <li>
+          Stanite uspravno u sredinu kadra, s oba stopala na podu. Mirujte <b>dvije sekunde</b> dok
+          se traka ne popuni.
+        </li>
+        <li>Kada se pojave procenti, pokušajte trčati u mjestu, čučnuti ili zakoračiti ustranu.</li>
+      </ol>
+      <p>
+        Nakon uključivanja kamere ili odabira <b>Ponovi kalibraciju</b> imate pet sekundi da
+        zauzmete položaj. Kalibracija zatim počinje kada se vidi cijelo tijelo.
+      </p>
+      <p>
+        Dinamička kalibracija prati dužinu trupa te širinu ramena i kukova. Ponovite početnu
+        kalibraciju ako pomjerite kameru ili se promijeni korisnik.
+      </p>
+      <form method="dialog"><button autofocus>U redu</button></form>
+    </dialog>
+    <main>
+      <section id="feed">
+        <div class="row">
+          <h2>Kamera</h2>
+          <span id="stats">Isključena</span><button id="help" aria-haspopup="dialog">Upute</button
+          ><button id="toggle">Uključi kameru</button>
+        </div>
+        <div id="screen">
+          <div id="cue" hidden></div>
+          <video muted playsinline></video><canvas id="overlay"></canvas>
+          <div id="empty">
+            <svg
+              width="80"
+              viewBox="0 0 80 88"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+            >
+              <path d="M3 20V4H19M61 4H77V20M3 68V84H19M61 84H77V68" opacity=".5" />
+              <circle cx="40" cy="19" r="7" />
+              <path d="M14 44L30 33H50L66 44M30 33L34 52L24 72M50 33L46 52L56 72M34 52H46" /></svg
+            ><b>Praćenje cijelog tijela</b
+            ><span>Uključite kameru i odmaknite se<br />dok vam se ne vide glava i stopala.</span>
+          </div>
+        </div>
+        <div id="instructions">
+          <span id="status" role="status"
+            >Za kalibraciju stanite uspravno i mirujte dvije sekunde.</span
+          ><button id="reset" disabled>Ponovi kalibraciju</button>
+        </div>
+        <progress max="1" value="0"></progress>
+      </section>
+      <aside>
+        <section>
+          <div class="row"><h2>Predviđanja modela</h2></div>
+          <div id="bars"></div>
+        </section>
+        <section id="output">
+          <div class="row">
+            <h2>Kontroler</h2>
+            <span>Filtrirani izlaz</span>
+          </div>
+          <div id="states">
+            <div>Staza<b id="lane">—</b></div>
+            <div>Kretanje<b id="move">—</b></div>
+            <div>Položaj<b id="pose">—</b></div>
+          </div>
+          <div class="caption">Posljednje radnje</div>
+          <div id="events">Čeka se pokret</div>
+        </section>
+      </aside>
+    </main>
+    <footer>
+      MediaPipe Pose · 33 ključne tačke <span>16 uzoraka na 30 Hz</span><span>Lokalna obrada</span>
+    </footer>
+    <script type="module" src="lab.mjs"></script>
+  </body>
+</html>

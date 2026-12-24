@@ -1,0 +1,254 @@
+[
+  {
+    "start": 0,
+    "end": 40.58,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 40.58,
+    "end": 42.5,
+    "locomotion": null,
+    "maneuver": null,
+    "lane": "center"
+  },
+  {
+    "start": 42.5,
+    "end": 52.25,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 52.25,
+    "end": 56.4,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 56.4,
+    "end": 67.55,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 67.55,
+    "end": 71.7,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 71.7,
+    "end": 82.6,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 82.6,
+    "end": 92.6,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 92.6,
+    "end": 94.42,
+    "locomotion": "idle",
+    "maneuver": "crouch",
+    "lane": "center"
+  },
+  {
+    "start": 94.42,
+    "end": 95.76,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 95.76,
+    "end": 96.59,
+    "locomotion": "idle",
+    "maneuver": "crouch",
+    "lane": "center"
+  },
+  {
+    "start": 96.59,
+    "end": 115.99,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 115.99,
+    "end": 120.32,
+    "locomotion": "idle",
+    "maneuver": "crouch",
+    "lane": "center"
+  },
+  {
+    "start": 120.32,
+    "end": 139.8,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 139.8,
+    "end": 140.27,
+    "locomotion": "idle",
+    "maneuver": "jump",
+    "lane": "center"
+  },
+  {
+    "start": 140.27,
+    "end": 152.73,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 152.73,
+    "end": 153.2,
+    "locomotion": "idle",
+    "maneuver": "jump",
+    "lane": "center"
+  },
+  {
+    "start": 153.2,
+    "end": 166.3,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 166.3,
+    "end": 166.7,
+    "locomotion": "idle",
+    "maneuver": "jump",
+    "lane": "center"
+  },
+  {
+    "start": 166.7,
+    "end": 176.8,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 176.8,
+    "end": 181.56,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 181.56,
+    "end": 188.85,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 188.85,
+    "end": 193.2,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 193.2,
+    "end": 196.37,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 196.37,
+    "end": 196.77,
+    "locomotion": "idle",
+    "maneuver": "jump",
+    "lane": "center"
+  },
+  {
+    "start": 196.77,
+    "end": 198.35,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 198.35,
+    "end": 200.1,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 200.1,
+    "end": 204.85,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 204.85,
+    "end": 211.22,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 211.22,
+    "end": 211.98,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 211.98,
+    "end": 212.59,
+    "locomotion": "idle",
+    "maneuver": "crouch",
+    "lane": "center"
+  },
+  {
+    "start": 212.59,
+    "end": 220.0,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 220.0,
+    "end": 228.76,
+    "locomotion": null,
+    "maneuver": null,
+    "lane": "center"
+  },
+  {
+    "start": 228.76,
+    "end": 229.2,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 229.2,
+    "end": 239.75,
+    "locomotion": "run",
+    "maneuver": "none",
+    "lane": "center"
+  },
+  {
+    "start": 239.75,
+    "end": 246.837333333,
+    "locomotion": "idle",
+    "maneuver": "none",
+    "lane": "center"
+  }
+]
